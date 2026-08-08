@@ -1,0 +1,2 @@
+model_name,rmse,global_mean
+"Matrix Factorization (SGD, numpy)",0.968,9.22025688880399
