@@ -1806,7 +1806,7 @@ elif page == PAGE_INSIGHT:
             return ""
 
         styled_gap = (
-            gap_df.style.applymap(_color_gap, subset=[SCORE_LABELS[c] for c in DETAIL_SCORE_COLS])
+            gap_df.style.map(_color_gap, subset=[SCORE_LABELS[c] for c in DETAIL_SCORE_COLS])
             .format({SCORE_LABELS[c]: "{:.2f}" for c in DETAIL_SCORE_COLS}, na_rep="—")
         )
         st.dataframe(styled_gap, hide_index=True, use_container_width=True)
